@@ -1,0 +1,452 @@
+[
+  {
+    "id": "upi_collect_request",
+    "name": "UPI Collect Request Scam",
+    "name_hi": "UPI कलेक्ट अनुरोध घोटाला",
+    "how_it_works": "Fraudsters send a UPI collect request or QR code claiming you will receive a refund, prize, or marketplace payment. When you approve the prompt and enter your UPI PIN, money is debited from your bank account instead.",
+    "how_it_works_hi": "ठग आपको रिफंड, इनाम या सामान के पैसे भेजने का झांसा देकर UPI कलेक्ट अनुरोध या QR कोड भेजते हैं। जैसे ही आप इसे स्वीकार करके UPI पिन डालते हैं, पैसे आने के बजाय आपके खाते से कट जाते हैं।",
+    "warning_signs": [
+      "Asks you to enter your UPI PIN or approve a collect notification to receive money",
+      "Claims a QR code will credit a refund, cashback, or advance payment",
+      "Shows an outgoing 'Pay' or 'Collect' screen with an amount filled in"
+    ],
+    "warning_signs_hi": [
+      "पैसे पाने के लिए UPI पिन डालने या कलेक्ट अनुरोध स्वीकार करने को कहना",
+      "QR कोड स्कैन करने पर रिफंड या कैशबैक मिलने का दावा करना",
+      "पेमेंट ऐप में पहले से भरी राशि के साथ भुगतान स्क्रीन खुलना"
+    ],
+    "what_to_do": [
+      "Decline the collect request immediately and never enter your UPI PIN to receive money",
+      "Block the sender and report the UPI ID inside your payment app",
+      "If money was debited, call 1930 immediately and report on cybercrime.gov.in"
+    ],
+    "what_to_do_hi": [
+      "कलेक्ट अनुरोध तुरंत अस्वीकार करें—पैसे पाने के लिए कभी UPI पिन न डालें",
+      "भेजने वाले को ब्लॉक करें और अपनी पेमेंट ऐप में उस UPI ID की रिपोर्ट करें",
+      "पैसे कट जाने पर तुरंत 1930 पर कॉल करें और cybercrime.gov.in पर शिकायत दर्ज करें"
+    ],
+    "related_scam_types": ["phishing", "social engineering", "fake offer"],
+    "related_flags": ["upi_collect_request", "upi_receive_lure", "upi_pay_debit_warning"],
+    "keywords": ["upi", "collect", "upi://", "upi pin", "receive money", "cashback", "refund", "कलेक्ट"]
+  },
+  {
+    "id": "fake_kyc_bank_block",
+    "name": "Fake KYC / Bank Account Block Scam",
+    "name_hi": "नकली KYC / बैंक खाता बंद होने का घोटाला",
+    "how_it_works": "Scammers send urgent SMS or WhatsApp messages impersonating SBI, HDFC, ICICI, or Paytm claiming your account will be blocked today unless you update KYC via a link. The link steals your netbanking login, card details, and OTP.",
+    "how_it_works_hi": "धोखेबाज़ SBI, HDFC, ICICI या Paytm के नाम से डरावने SMS या व्हाट्सऐप भेजते हैं कि KYC न करने पर आज ही आपका खाता बंद हो जाएगा। दिए गए लिंक पर जाकर लॉगिन या OTP डालने पर खाता खाली हो जाता है।",
+    "warning_signs": [
+      "Threatens immediate account, wallet, or card suspension within 24 hours",
+      "Uses unofficial lookalike links like sbi-kyc-update.xyz or bit.ly shorteners",
+      "Requests netbanking password, ATM PIN, CVV, or OTP"
+    ],
+    "warning_signs_hi": [
+      "24 घंटे में बैंक खाता, वॉलेट या कार्ड बंद होने की धमकी",
+      "sbi-kyc-update.xyz जैसे नकली या छोटे (bit.ly) लिंक भेजना",
+      "नेटबैंकिंग पासवर्ड, ATM पिन, CVV या OTP मांगना"
+    ],
+    "what_to_do": [
+      "Never click KYC links in SMS or WhatsApp messages",
+      "Open your official bank mobile app directly to check if any KYC is actually pending",
+      "Forward phishing SMS to 1909/7726 and report on cybercrime.gov.in"
+    ],
+    "what_to_do_hi": [
+      "SMS या व्हाट्सऐप में आए किसी भी KYC लिंक पर क्लिक न करें",
+      "अपने बैंक की आधिकारिक मोबाइल ऐप खोलकर ही KYC स्थिति जांचें",
+      "फ़िशिंग संदेश की शिकायत cybercrime.gov.in पर करें"
+    ],
+    "related_scam_types": ["KYC fraud", "phishing", "fraudulent website"],
+    "related_flags": ["kyc_update_lure", "threat_account_or_legal", "otp_pin_cvv_request", "brand_lookalike"],
+    "keywords": ["kyc", "re-kyc", "khata band", "account blocked", "account suspended", "खाता बंद", "केवाईसी"]
+  },
+  {
+    "id": "electricity_bill_disconnection",
+    "name": "Electricity Bill Disconnection Scam",
+    "name_hi": "बिजली बिल और कनेक्शन कटने का घोटाला",
+    "how_it_works": "Victims receive an SMS or WhatsApp warning that their electricity power will be disconnected tonight due to an unpaid bill, urging them to call a mobile number. The caller tricks them into installing remote screen-sharing apps or paying via a fake link.",
+    "how_it_works_hi": "पीड़ित को संदेश मिलता है कि पिछला बिल बकाया होने के कारण आज रात बिजली काट दी जाएगी और तुरंत दिए गए मोबाइल नंबर पर कॉल करने को कहा जाता है। कॉल पर ठग स्क्रीन-शेयरिंग ऐप डलवाकर या नकली लिंक से पैसे उड़ा लेते हैं।",
+    "warning_signs": [
+      "Claims power will be cut at 9:30 PM or tonight unless paid immediately",
+      "Lists a personal 10-digit mobile number for an electricity board officer",
+      "Asks you to download AnyDesk, TeamViewer, or QuickSupport"
+    ],
+    "warning_signs_hi": [
+      "आज रात बिजली कनेक्शन कटने की तत्काल धमकी",
+      "बिजली विभाग के नाम पर किसी निजी 10 अंकों के मोबाइल नंबर पर कॉल करने को कहना",
+      "AnyDesk, TeamViewer या QuickSupport जैसी ऐप डाउनलोड करने को कहना"
+    ],
+    "what_to_do": [
+      "Check your real electricity bill status inside your official DISCOM app or UPI biller",
+      "Never call mobile numbers listed in threatening disconnection texts",
+      "Uninstall any remote-access app immediately if installed and call 1930"
+    ],
+    "what_to_do_hi": [
+      "अपने बिजली बोर्ड की आधिकारिक ऐप या UPI बिल पेमेंट से असली बिल जांचें",
+      "धमकी भरे संदेश में दिए निजी मोबाइल नंबर पर कभी कॉल न करें",
+      "यदि कोई रिमोट-एक्सेस ऐप डाउनलोड की है तो तुरंत हटाएं और 1930 पर कॉल करें"
+    ],
+    "related_scam_types": ["social engineering", "phishing"],
+    "related_flags": ["threat_account_or_legal", "urgency_words", "money_or_gift_card_request"],
+    "keywords": ["electricity", "bijli", "power cut", "disconnection", "discom", "meter", "बिजली"]
+  },
+  {
+    "id": "courier_customs_parcel",
+    "name": "Courier / Customs Parcel Scam",
+    "name_hi": "कूरियर / कस्टम पार्सल घोटाला",
+    "how_it_works": "Scammers send fake India Post, FedEx, DHL, or BlueDart messages claiming a parcel is stuck due to an unpaid customs fee or incomplete address—or a phone call claiming an illegal parcel was sent in your Aadhaar name.",
+    "how_it_works_hi": "ठग India Post, FedEx, DHL या BlueDart के नाम से नकली संदेश भेजते हैं कि कस्टम शुल्क या गलत पते के कारण आपका पार्सल रुका हुआ है, या फोन करके कहते हैं कि आपके आधार पर गैर-कानूनी पार्सल पकड़ा गया है।",
+    "warning_signs": [
+      "Asks for a small ₹10–₹100 redelivery or customs fee on an unknown link",
+      "Uses lookalike tracking URLs instead of indiapost.gov.in or fedex.com",
+      "Threatens customs seizure or police escalation over an unrequested parcel"
+    ],
+    "warning_signs_hi": [
+      "असत्यापित लिंक पर छोटा कस्टम या डिलीवरी शुल्क भरने को कहना",
+      "indiapost.gov.in या fedex.com के बजाय मिलते-जुलते नकली लिंक देना",
+      "अनजान पार्सल के नाम पर कस्टम या पुलिस कार्रवाई का डर दिखाना"
+    ],
+    "what_to_do": [
+      "Ignore links and verify any tracking number only on the courier’s official website",
+      "Do not share card details for small re-delivery charges",
+      "Report fake parcel texts and block the sender"
+    ],
+    "what_to_do_hi": [
+      "लिंक न खोलें—केवल कूरियर कंपनी की आधिकारिक वेबसाइट पर ट्रैकिंग नंबर जांचें",
+      "छोटे डिलीवरी शुल्क के नाम पर कार्ड या UPI विवरण न डालें",
+      "फर्जी पार्सल संदेश भेजने वाले नंबर को ब्लॉक और रिपोर्ट करें"
+    ],
+    "related_scam_types": ["phishing", "social engineering"],
+    "related_flags": ["authority_impersonation", "money_or_gift_card_request", "suspicious_link"],
+    "keywords": ["courier", "parcel", "customs", "fedex", "dhl", "india post", "bluedart", "delhivery", "पार्सल", "कस्टम"]
+  },
+  {
+    "id": "digital_arrest_call",
+    "name": "Digital Arrest Call Scam",
+    "name_hi": "डिजिटल अरेस्ट (फर्जी पुलिस/CBI कॉल) घोटाला",
+    "how_it_works": "Fraudsters pose as CBI, Mumbai Police, TRAI, or Narcotics officers on WhatsApp video calls, claiming your Aadhaar or SIM is linked to money laundering. They keep you isolated on video under 'digital arrest' and demand money transfers to 'verify' or clear your name.",
+    "how_it_works_hi": "ठग WhatsApp वीडियो कॉल पर CBI, पुलिस, TRAI या नारकोटिक्स अधिकारी बनकर दावा करते हैं कि आपका आधार या सिम मनी लॉन्ड्रिंग में फंसा है। वे आपको 'डिजिटल अरेस्ट' के नाम पर वीडियो कॉल पर डराए रखते हैं और 'जांच' के लिए पैसे ट्रांसफर करने को कहते हैं।",
+    "warning_signs": [
+      "Police, CBI, or court proceedings conducted over WhatsApp or Skype video calls",
+      "Claims you are under 'digital arrest' and forbids you from telling family",
+      "Demands money transfer to an RBI or 'escrow verification' account"
+    ],
+    "warning_signs_hi": [
+      "पुलिस, CBI या अदालत की कार्यवाही WhatsApp या वीडियो कॉल पर होना",
+      "'डिजिटल अरेस्ट' का दावा करके परिवार को बताने से मना करना",
+      "मामला खत्म करने या जांच के नाम पर पैसे ट्रांसफर करने को कहना"
+    ],
+    "what_to_do": [
+      "Remember: Indian law enforcement NEVER conducts 'digital arrest' over video calls",
+      "Disconnect the call immediately and inform a trusted family member",
+      "Call 1930 or visit your local police station to report the caller"
+    ],
+    "what_to_do_hi": [
+      "याद रखें: भारतीय पुलिस या CBI कभी भी वीडियो कॉल पर 'डिजिटल अरेस्ट' नहीं करती",
+      "कॉल तुरंत काटें और परिवार या नज़दीकी पुलिस थाने को बताएं",
+      "तुरंत 1930 पर कॉल करें और cybercrime.gov.in पर शिकायत दर्ज करें"
+    ],
+    "related_scam_types": ["social engineering"],
+    "related_flags": ["authority_impersonation", "threat_account_or_legal", "money_or_gift_card_request"],
+    "keywords": ["digital arrest", "cbi", "narcotics", "trai", "money laundering", "arrest warrant", "cyber crime", "डिजिटल अरेस्ट", "गिरफ्तारी"]
+  },
+  {
+    "id": "fake_job_wfh",
+    "name": "Fake Job / Work-From-Home Task Scam",
+    "name_hi": "फर्जी नौकरी / घर से काम (Task) घोटाला",
+    "how_it_works": "Victims receive WhatsApp or Telegram offers promising ₹2,000–₹8,000 daily for liking YouTube videos or rating hotels. After paying small initial payouts to build trust, scammers demand larger 'prepaid task' deposits and freeze withdrawals.",
+    "how_it_works_hi": "WhatsApp या टेलीग्राम पर YouTube वीडियो लाइक करने या रिव्यू लिखने के बदले रोज़ ₹2,000–₹8,000 कमाने का ऑफर दिया जाता है। शुरू में छोटे पैसे देकर भरोसा जीतने के बाद 'प्रीपेड टास्क' के नाम पर बड़ी रकम जमा कराई जाती है और पैसे फंसा लिए जाते हैं।",
+    "warning_signs": [
+      "Unsolicited high-paying part-time offers over WhatsApp or Telegram",
+      "Requires 'prepaid deposits', VIP upgrades, or registration fees to unlock earnings",
+      "Uses fake dashboard websites showing trapped earnings"
+    ],
+    "warning_signs_hi": [
+      "WhatsApp या टेलीग्राम पर बिना आवेदन के भारी कमाई वाली पार्ट-टाइम नौकरी का ऑफर",
+      "कमाई निकालने से पहले 'प्रीपेड डिपॉज़िट', VIP अपग्रेड या रजिस्ट्रेशन फीस मांगना",
+      "नकली वेबसाइट पर फंसी हुई कमाई दिखाकर और पैसे मांगना"
+    ],
+    "what_to_do": [
+      "Never pay money or deposit funds to receive a salary or task payout",
+      "Leave the Telegram/WhatsApp group and block the recruiter",
+      "If you lost money, preserve transaction IDs and call 1930 immediately"
+    ],
+    "what_to_do_hi": [
+      "नौकरी या कमाई पाने के लिए कभी भी पहले पैसे जमा न करें",
+      "टेलीग्राम/व्हाट्सऐप ग्रुप तुरंत छोड़ें और भेजने वाले को ब्लॉक करें",
+      "पैसे जाने पर लेन-देन के स्क्रीनशॉट संभाल कर तुरंत 1930 पर कॉल करें"
+    ],
+    "related_scam_types": ["job scam", "fake offer"],
+    "related_flags": ["money_or_gift_card_request", "prize_lottery_cashback"],
+    "keywords": ["work from home", "part time", "part-time", "job offer", "telegram", "like videos", "prepaid task", "registration fee", "नौकरी"]
+  },
+  {
+    "id": "loan_app_harassment",
+    "name": "Instant Loan App Harassment Scam",
+    "name_hi": "फर्जी इंस्टेंट लोन ऐप व ब्लैकमेल घोटाला",
+    "how_it_works": "Unregistered loan apps downloaded via APK links offer instant loans without paperwork while harvesting your phone contacts and photo gallery. Even after repayment, operators extort victims using morphed photos and threats to message contacts.",
+    "how_it_works_hi": "APK लिंक से डाउनलोड होने वाली गैर-पंजीकृत लोन ऐप बिना कागजात तुरंत लोन देती हैं, लेकिन साथ ही आपके फोन के कॉन्टैक्ट्स और फोटो चुरा लेती हैं। पैसे लौटाने के बाद भी ये परिवार को एडिटेड फोटो भेजने की धमकी देकर वसूली करती हैं।",
+    "warning_signs": [
+      "Shared as a direct .apk download link outside Play Store / RBI-registered NBFCs",
+      "Demands full access to Contacts, Gallery, and Call Logs",
+      "Charges extreme interest within 7 days and uses abusive WhatsApp extortion"
+    ],
+    "warning_signs_hi": [
+      "Play Store या RBI-पंजीकृत NBFC के बाहर सीधे .apk लिंक से ऐप डाउनलोड कराना",
+      "फोन के कॉन्टैक्ट्स, गैलरी और कॉल लॉग की पूरी अनुमति मांगना",
+      "7 दिनों में भारी ब्याज और व्हाट्सऐप पर धमकी व ब्लैकमेल करना"
+    ],
+    "what_to_do": [
+      "Do not pay extortion demands—paying once rarely stops harassment",
+      "Revoke app permissions, uninstall the app, and inform close contacts beforehand",
+      "Report the app and threatening numbers on cybercrime.gov.in and RBI Sachet portal"
+    ],
+    "what_to_do_hi": [
+      "ब्लैकमेल के दबाव में बार-बार पैसे न भेजें—इससे धमकी नहीं रुकती",
+      "ऐप की अनुमतियां बंद करके उसे हटाएं और करीबी लोगों को पहले ही सावधान कर दें",
+      "cybercrime.gov.in और RBI Sachet पोर्टल पर तुरंत शिकायत दर्ज करें"
+    ],
+    "related_scam_types": ["social engineering", "fraudulent website"],
+    "related_flags": ["threat_account_or_legal", "money_or_gift_card_request"],
+    "keywords": ["loan app", "instant loan", "apk", "morphed", "contacts", "harassment", "extortion", "लोन ऐप"]
+  },
+  {
+    "id": "lottery_kbc",
+    "name": "Lottery / KBC Prize Scam",
+    "name_hi": "लॉटरी / KBC इनाम घोटाला",
+    "how_it_works": "Messages or WhatsApp voice notes claim you won ₹25 lakh in a KBC or WhatsApp lucky draw. Scammers then demand 'processing fees', GST, or bank charges upfront before releasing the non-existent prize.",
+    "how_it_works_hi": "व्हाट्सऐप मैसेज या ऑडियो भेजकर दावा किया जाता है कि आपने KBC या लकी ड्रॉ में ₹25 लाख का इनाम जीता है। इनाम की रकम देने से पहले 'प्रोसेसिंग फीस', GST या बैंक चार्ज के नाम पर पैसे ठगे जाते हैं।",
+    "warning_signs": [
+      "Claims you won a lottery, KBC draw, or lucky number you never entered",
+      "Asks for advance processing fee, GST, or gift cards to unlock winnings",
+      "Comes from unknown international numbers (+92 / +44) with edited posters"
+    ],
+    "warning_signs_hi": [
+      "जिस प्रतियोगिता में आपने हिस्सा नहीं लिया, उसमें लाखों का इनाम जीतने का दावा",
+      "इनाम पाने के लिए पहले प्रोसेसिंग फीस, GST या गिफ्ट कार्ड मांगना",
+      "अनजान विदेशी नंबरों से एडिट किए गए पोस्टर या ऑडियो संदेश आना"
+    ],
+    "what_to_do": [
+      "Never pay any fee, tax, or deposit to claim a prize",
+      "Block the number and delete the chat",
+      "Warn family elders who may recognize TV show logos used in fake posters"
+    ],
+    "what_to_do_hi": [
+      "इनाम पाने के लिए कभी भी कोई फीस, टैक्स या जमा राशि न भेजें",
+      "नंबर ब्लॉक करें और चैट हटा दें",
+      "परिवार के बुजुर्गों को बताएं कि TV शो के नाम व फोटो का दुरुपयोग किया जा रहा है"
+    ],
+    "related_scam_types": ["lottery", "fake offer"],
+    "related_flags": ["prize_lottery_cashback", "money_or_gift_card_request"],
+    "keywords": ["kbc", "lottery", "jackpot", "lucky draw", "inaam", "inam", "25 lakh", "लॉटरी", "इनाम"]
+  },
+  {
+    "id": "sim_swap",
+    "name": "SIM Swap / eSIM Fraud",
+    "name_hi": "SIM स्वैप / eSIM धोखाधड़ी",
+    "how_it_works": "Attackers gather your personal info via phishing, then trick you into forwarding a telecom SMS or approving an eSIM upgrade request. Once your SIM loses signal, they receive all bank OTPs on their device.",
+    "how_it_works_hi": "ठग पहले आपकी निजी जानकारी जुटाते हैं और फिर फोन/SMS से आपसे टेलीकॉम का एक कोड फॉरवर्ड करवाकर आपका नंबर अपने SIM या eSIM पर ट्रांसफर कर लेते हैं। आपका नेटवर्क जाते ही बैंक के सभी OTP उनके फोन पर जाने लगते हैं।",
+    "warning_signs": [
+      "Caller pretends to be Airtel, Jio, or Vi offering a free 5G upgrade or eSIM switch",
+      "Asks you to forward an SMS containing a 19-digit SIM number or eSIM QR",
+      "Your mobile signal suddenly drops to 'No Service' unexpectedly"
+    ],
+    "warning_signs_hi": [
+      "Airtel, Jio या Vi अधिकारी बनकर 5G अपग्रेड या eSIM बदलने के लिए कॉल आना",
+      "19 अंकों का SIM नंबर या eSIM अनुरोध SMS फॉरवर्ड करने को कहना",
+      "अचानक आपके फोन से मोबाइल नेटवर्क गायब होकर 'No Service' दिखना"
+    ],
+    "what_to_do": [
+      "Never forward SIM upgrade codes or eSIM QR emails to callers",
+      "If your SIM suddenly loses signal, contact your telecom operator and freeze bank accounts immediately",
+      "Enable SIM lock PIN and app-based 2FA instead of SMS OTPs where available"
+    ],
+    "what_to_do_hi": [
+      "किसी भी कॉलर के कहने पर SIM अपग्रेड कोड या eSIM QR कभी साझा न करें",
+      "अचानक नेटवर्क जाने पर तुरंत टेलीकॉम कंपनी से संपर्क करें और बैंक खाते फ्रीज़ कराएं",
+      "बैंक लेनदेन के लिए ईमेल/ऐप अलर्ट भी सक्रिय रखें"
+    ],
+    "related_scam_types": ["phishing", "social engineering"],
+    "related_flags": ["authority_impersonation", "otp_pin_cvv_request"],
+    "keywords": ["sim swap", "esim", "e-sim", "sim band", "5g upgrade", "airtel", "jio", "सिम बंद"]
+  },
+  {
+    "id": "olx_marketplace_advance",
+    "name": "OLX / Marketplace Advance Payment & QR Scam",
+    "name_hi": "OLX / मार्केटप्लेस एडवांस पेमेंट व QR घोटाला",
+    "how_it_works": "Fake buyers or sellers on OLX, Facebook Marketplace, or Quikr often impersonate army personnel transferring soon, offering quick payment via QR code or asking for an upfront 'gate pass' / delivery advance.",
+    "how_it_works_hi": "OLX या फेसबुक मार्केटप्लेस पर नकली खरीदार या विक्रेता अक्सर सेना/CISF कर्मी बनकर तुरंत एडवांस देने की बात करते हैं और पैसे भेजने के नाम पर QR कोड स्कैन कराते हैं या 'गेट पास/डिलीवरी' शुल्क मांगते हैं।",
+    "warning_signs": [
+      "Buyer refuses to meet or inspect item and insists on paying immediately via QR code",
+      "Sends fake army/CRPF ID cards to earn quick trust",
+      "Asks you to scan a QR code or pay a small 'verification ₹10' first"
+    ],
+    "warning_signs_hi": [
+      "सामान देखे बिना ही तुरंत QR कोड से एडवांस पेमेंट भेजने की जिद",
+      "भरोसा जीतने के लिए फर्जी आर्मी या सरकारी पहचान पत्र की फोटो भेजना",
+      "पैसे पाने से पहले 'वेरिफिकेशन' के लिए ₹10 या QR कोड स्कैन करने को कहना"
+    ],
+    "what_to_do": [
+      "Never scan a QR code or accept a collect request when selling items",
+      "Meet buyers in safe public places and confirm funds directly in your bank balance",
+      "Report suspicious buyer/seller profiles on the marketplace platform"
+    ],
+    "what_to_do_hi": [
+      "सामान बेचते समय कभी भी पैसे लेने के लिए QR कोड स्कैन न करें",
+      "हमेशा सुरक्षित सार्वजनिक स्थान पर मिलें और अपने बैंक बैलेंस में पैसे आने की जांच करें",
+      "संदिग्ध प्रोफ़ाइल की शिकायत मार्केटप्लेस ऐप और cybercrime.gov.in पर करें"
+    ],
+    "related_scam_types": ["social engineering", "phishing"],
+    "related_flags": ["upi_receive_lure", "upi_collect_request", "upi_pay_debit_warning"],
+    "keywords": ["olx", "quikr", "marketplace", "army", "gate pass", "advance payment", "buyer", "qr code"]
+  },
+  {
+    "id": "investment_crypto",
+    "name": "Fake Investment / Crypto Trading Scam",
+    "name_hi": "फर्जी निवेश / क्रिप्टो ट्रेडिंग घोटाला",
+    "how_it_works": "Victims are added to WhatsApp or Telegram 'VIP stock/crypto' groups showing fake profit screenshots. They are lured onto clone trading apps where balances appear to grow, but withdrawals are blocked behind fake 'tax' or 'liquidity' fees.",
+    "how_it_works_hi": "WhatsApp या टेलीग्राम के 'VIP स्टॉक/क्रिप्टो' ग्रुप में जोड़कर नकली मुनाफे के स्क्रीनशॉट दिखाए जाते हैं। नकली ट्रेडिंग ऐप पर बड़ा लाभ दिखता है, लेकिन पैसे निकालने पर 'टैक्स' या 'रिलीज फीस' मांगकर ठगी की जाती है।",
+    "warning_signs": [
+      "Promises guaranteed 20%–300% returns in days via WhatsApp/Telegram tips",
+      "Directs you to download an unverified trading app or web link",
+      "Demands extra 'withdrawal tax' or 'margin top-up' before releasing profits"
+    ],
+    "warning_signs_hi": [
+      "WhatsApp/टेलीग्राम पर कुछ ही दिनों में गारंटीड भारी मुनाफे का वादा",
+      "SEBI-पंजीकृत ब्रोकर के बजाय अनजान ऐप या वेबसाइट लिंक पर निवेश कराना",
+      "मुनाफा निकालने के नाम पर अतिरिक्त 'टैक्स' या 'प्रोसेसिंग फीस' मांगना"
+    ],
+    "what_to_do": [
+      "Verify any broker or advisor on SEBI’s official registered intermediaries portal",
+      "Do not pay extra 'withdrawal taxes'—legitimate platforms never lock funds behind upfront fees",
+      "Stop transferring funds immediately and report on cybercrime.gov.in / 1930"
+    ],
+    "what_to_do_hi": [
+      "निवेश से पहले SEBI की आधिकारिक वेबसाइट पर ब्रोकर या सलाहकार का पंजीकरण जांचें",
+      "फंसे पैसे निकालने के नाम पर और टैक्स/फीस बिल्कुल न भरें",
+      "तुरंत पैसे भेजना बंद करें और 1930 या cybercrime.gov.in पर रिपोर्ट करें"
+    ],
+    "related_scam_types": ["fake offer", "fraudulent website", "social engineering"],
+    "related_flags": ["money_or_gift_card_request", "suspicious_link", "prize_lottery_cashback"],
+    "keywords": ["crypto", "bitcoin", "usdt", "trading", "stock tips", "guaranteed return", "vip group", "withdrawal fee", "निवेश", "क्रिप्टो"]
+  },
+  {
+    "id": "fake_customer_care",
+    "name": "Fake Customer Care Number Scam",
+    "name_hi": "नकली कस्टमर केयर नंबर घोटाला",
+    "how_it_works": "Fraudsters plant fake toll-free or mobile numbers on Google Maps, search ads, and social media replies for banks, airlines, and delivery apps. When you call for help, they guide you into sharing OTPs or installing screen-sharing tools.",
+    "how_it_works_hi": "ठग Google सर्च, मैप्स या सोशल मीडिया पर बैंकों, एयरलाइंस और शॉपिंग ऐप्स के नाम से अपने नकली कस्टमर केयर नंबर डाल देते हैं। मदद के लिए कॉल करने पर वे रिफंड के बहाने OTP पूछते हैं या स्क्रीन-शेयरिंग ऐप डलवाते हैं।",
+    "warning_signs": [
+      "Number found via unverified Google Maps edit or social media comment rather than the official app",
+      "Customer care agent asks you to install AnyDesk/RustDesk or send a ₹1/₹10 'test payment'",
+      "Agent calls back from a normal 10-digit mobile number"
+    ],
+    "warning_signs_hi": [
+      "आधिकारिक ऐप या वेबसाइट के बजाय Google सर्च या कमेंट्स से मिला नंबर",
+      "कस्टमर केयर एजेंट द्वारा AnyDesk डाउनलोड करने या ₹1/₹10 टेस्ट पेमेंट भेजने को कहना",
+      "आधिकारिक टोल-फ्री के बजाय सामान्य मोबाइल नंबर से कॉल आना"
+    ],
+    "what_to_do": [
+      "Always get customer care numbers strictly from inside the official app or back of your bank card",
+      "Hang up immediately if an agent asks for OTP, PIN, or remote screen access",
+      "Report fake business listings on Google Maps and cybercrime.gov.in"
+    ],
+    "what_to_do_hi": [
+      "कस्टमर केयर नंबर हमेशा आधिकारिक ऐप, वेबसाइट या बैंक कार्ड के पीछे से ही लें",
+      "यदि कोई OTP, पिन या स्क्रीन-शेयरिंग मांगे तो तुरंत कॉल काट दें",
+      "नकली नंबर की रिपोर्ट Google और cybercrime.gov.in पर करें"
+    ],
+    "related_scam_types": ["social engineering", "phishing"],
+    "related_flags": ["authority_impersonation", "otp_pin_cvv_request"],
+    "keywords": ["customer care", "helpline", "toll free", "anydesk", "teamviewer", "support number", "कस्टमर केयर"]
+  },
+  {
+    "id": "aadhaar_pan_update",
+    "name": "Aadhaar / PAN Update Scam",
+    "name_hi": "आधार / पैन कार्ड अपडेट घोटाला",
+    "how_it_works": "Messages warn that your PAN card will become invalid or your Aadhaar needs biometric/document re-verification via a third-party link. Entering details exposes your identity documents and bank OTPs.",
+    "how_it_works_hi": "संदेश में चेतावनी दी जाती है कि आपका पैन कार्ड रद्द होने वाला है या आधार तुरंत अपडेट न करने पर जुर्माना लगेगा। नकली लिंक पर जानकारी और OTP डालने से पहचान व बैंक खाते की चोरी हो जाती है।",
+    "warning_signs": [
+      "Claims PAN will be deactivated today unless linked via a non-gov.in link",
+      "Uses lookalike sites instead of incometax.gov.in or uidai.gov.in",
+      "Requests Aadhaar/PAN uploads paired with bank OTP or ₹500–₹1,000 fee"
+    ],
+    "warning_signs_hi": [
+      "gov.in के अलावा किसी अन्य लिंक से आज ही पैन/आधार लिंक करने की चेतावनी",
+      "incometax.gov.in या uidai.gov.in के बजाय मिलती-जुलती नकली वेबसाइट",
+      "दस्तावेज़ अपलोड के साथ बैंक OTP या शुल्क मांगना"
+    ],
+    "what_to_do": [
+      "Only use official '.gov.in' portals (uidai.gov.in and incometax.gov.in) or authorized Seva Kendras",
+      "Lock your Aadhaar biometrics via the official mAadhaar app if details were leaked",
+      "Never share Aadhaar OTPs with callers or third-party links"
+    ],
+    "what_to_do_hi": [
+      "केवल आधिकारिक '.gov.in' वेबसाइट (uidai.gov.in, incometax.gov.in) या अधिकृत केंद्र का उपयोग करें",
+      "जानकारी लीक होने की आशंका पर mAadhaar ऐप से अपना आधार बायोमेट्रिक लॉक करें",
+      "किसी भी कॉलर या बाहरी लिंक पर आधार OTP साझा न करें"
+    ],
+    "related_scam_types": ["KYC fraud", "phishing"],
+    "related_flags": ["kyc_update_lure", "authority_impersonation", "threat_account_or_legal"],
+    "keywords": ["aadhaar", "aadhar", "pan card", "uidai", "inoperative", "आधार", "पैन कार्ड"]
+  },
+  {
+    "id": "income_tax_refund",
+    "name": "Income Tax Refund Phishing Scam",
+    "name_hi": "इनकम टैक्स रिफंड फ़िशिंग घोटाला",
+    "how_it_works": "Fraudulent emails or SMS claim an Income Tax refund of ₹15,000–₹50,000 is approved and ask you to click a link to 'submit bank details'. The spoofed portal captures your netbanking credentials and debit card PIN/CVV.",
+    "how_it_works_hi": "नकली ईमेल या SMS भेजकर दावा किया जाता है कि आपका ₹15,000–₹50,000 का इनकम टैक्स रिफंड मंजूर हो गया है और बैंक खाता जोड़ने के लिए लिंक पर क्लिक करने को कहा जाता है। नकली साइट आपकी बैंकिंग जानकारी चुरा लेती है।",
+    "warning_signs": [
+      "Promises an unexpected tax refund requiring immediate link verification",
+      "Sender domain or URL is not an official incometax.gov.in address",
+      "Asks for debit card CVV, ATM PIN, or netbanking password to credit a refund"
+    ],
+    "warning_signs_hi": [
+      "बिना उम्मीद के टैक्स रिफंड पाने के लिए तुरंत लिंक पर खाता जोड़ने को कहना",
+      "प्रेषक या वेबसाइट का पता आधिकारिक incometax.gov.in न होना",
+      "रिफंड देने के नाम पर डेबिट कार्ड CVV, ATM पिन या नेटबैंकिंग पासवर्ड मांगना"
+    ],
+    "what_to_do": [
+      "Check refund status strictly by logging into incometax.gov.in directly",
+      "Remember: Income Tax refunds are credited automatically to pre-validated bank accounts",
+      "Report phishing emails to incident@cert-in.org.in and cybercrime.gov.in"
+    ],
+    "what_to_do_hi": [
+      "रिफंड की स्थिति हमेशा सीधे incometax.gov.in पर लॉगिन करके ही जांचें",
+      "याद रखें: टैक्स रिफंड सीधे आपके पूर्व-सत्यापित खाते में आता है, किसी लिंक से नहीं",
+      "फ़िशिंग ईमेल की शिकायत cybercrime.gov.in पर करें"
+    ],
+    "related_scam_types": ["phishing", "fraudulent website", "fake offer"],
+    "related_flags": ["authority_impersonation", "suspicious_link", "display_name_domain_mismatch"],
+    "keywords": ["income tax", "tax refund", "itr refund", "incometax", "आइटीआर", "आयकर", "रिफंड"]
+  },
+  {
+    "id": "matrimonial_romance",
+    "name": "Matrimonial / Romance Scam",
+    "name_hi": "मेट्रिमोनियल / ऑनलाइन दोस्ती (रोमांस) घोटाला",
+    "how_it_works": "Scammers create attractive NRI or doctor profiles on matrimonial or social apps, build emotional trust over weeks, and then invent an emergency—such as a detained airport gift parcel, customs fee, or sudden medical bill—asking you to send money.",
+    "how_it_works_hi": "ठग मेट्रिमोनियल या सोशल मीडिया पर NRI या डॉक्टर की आकर्षक नकली प्रोफ़ाइल बनाकर हफ्तों तक भावनात्मक भरोसा जीतते हैं। फिर वे एयरपोर्ट कस्टम पर गिफ्ट फंसने या अचानक मेडिकल इमरजेंसी का बहाना बनाकर पैसे मांगते हैं।",
+    "warning_signs": [
+      "Avoids live video calls and moves conversation quickly to WhatsApp",
+      "Claims to have sent expensive gifts or cash from abroad that are stuck at Indian Customs",
+      "Asks for urgent money transfers, gift cards, or crypto for emergencies"
+    ],
+    "warning_signs_hi": [
+      "लाइव वीडियो कॉल से बचना और जल्दी से निजी WhatsApp पर बात ले जाना",
+      "विदेश से महंगे गिफ्ट या डॉलर भेजने और एयरपोर्ट कस्टम पर फंसने की कहानी बनाना",
+      "आपात स्थिति बताकर पैसे, गिफ्ट कार्ड या क्रिप्टो भेजने को कहना"
+    ],
+    "what_to_do": [
+      "Never send money, customs fees, or crypto to someone you have never met in person",
+      "Do a reverse image search on profile photos and insist on live verification",
+      "Block the profile, report it on the matrimonial site, and call 1930 if money was sent"
+    ],
+    "what_to_do_hi": [
+      "जिस व्यक्ति से आप कभी आमने-सामने नहीं मिले, उसे कस्टम फीस या इमरजेंसी के नाम पर पैसे न भेजें",
+      "प्रोफ़ाइल फ़ोटो की रिवर्स इमेज जांच करें और किसी के दबाव में न आएं",
+      "प्रोफ़ाइल को ब्लॉक व रिपोर्ट करें और पैसे जाने पर 1930 पर कॉल करें"
+    ],
+    "related_scam_types": ["social engineering", "fake offer"],
+    "related_flags": ["money_or_gift_card_request", "urgency_words"],
+    "keywords": ["matrimonial", "nri", "customs gift", "airport parcel", "shaadi", "jeevansathi", "emergency funds", "gift parcel"]
+  }
+]

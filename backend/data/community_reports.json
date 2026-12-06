@@ -1,0 +1,68 @@
+[
+  {
+    "id": "RPT-104821",
+    "scam_type": "phishing",
+    "domain": "ebill-disconnect-alert.xyz",
+    "reported_date": "2026-12-02"
+  },
+  {
+    "id": "RPT-104822",
+    "scam_type": "phishing",
+    "domain": "ebill-disconnect-alert.xyz",
+    "reported_date": "2026-12-03"
+  },
+  {
+    "id": "RPT-104823",
+    "scam_type": "phishing",
+    "domain": "ebill-disconnect-alert.xyz",
+    "reported_date": "2026-12-05"
+  },
+  {
+    "id": "RPT-104905",
+    "scam_type": "KYC fraud",
+    "domain": "indiapost-parcel-kyc.top",
+    "reported_date": "2026-12-03"
+  },
+  {
+    "id": "RPT-104906",
+    "scam_type": "KYC fraud",
+    "domain": "indiapost-parcel-kyc.top",
+    "reported_date": "2026-12-04"
+  },
+  {
+    "id": "RPT-104930",
+    "scam_type": "lottery",
+    "domain": "kbc-winner-claim.click",
+    "reported_date": "2026-12-04"
+  },
+  {
+    "id": "RPT-104931",
+    "scam_type": "lottery",
+    "domain": "kbc-winner-claim.click",
+    "reported_date": "2026-12-05"
+  },
+  {
+    "id": "RPT-104952",
+    "scam_type": "KYC fraud",
+    "domain": "trai-sim-block-verify.online",
+    "reported_date": "2026-12-04"
+  },
+  {
+    "id": "RPT-104980",
+    "scam_type": "social engineering",
+    "domain": "cbi-digital-arrest-notice.site",
+    "reported_date": "2026-12-05"
+  },
+  {
+    "id": "RPT-104981",
+    "scam_type": "social engineering",
+    "domain": "cbi-digital-arrest-notice.site",
+    "reported_date": "2026-12-06"
+  },
+  {
+    "id": "RPT-105012",
+    "scam_type": "fraudulent website",
+    "domain": "instant-loan-cashnow.buzz",
+    "reported_date": "2026-12-05"
+  }
+]

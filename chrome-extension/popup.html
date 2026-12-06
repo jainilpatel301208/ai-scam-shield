@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Scam Shield</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <img src="icons/icon48.png" alt="AI Scam Shield logo" width="24" height="24" />
+          <div>
+            <h1 class="brand-title">AI Scam Shield</h1>
+            <p class="brand-sub">Detect · Explain · Prevent</p>
+          </div>
+        </div>
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+          <button type="button" id="lang-en" class="lang-btn active">EN</button>
+          <button type="button" id="lang-hi" class="lang-btn">हिंदी</button>
+        </div>
+      </header>
+
+      <section class="quick-bar">
+        <button type="button" id="scan-tab-btn" class="btn-secondary full">
+          Scan current tab URL
+        </button>
+      </section>
+
+      <section id="loading-card" class="card hidden" aria-live="polite">
+        <div class="loading-row">
+          <div class="spinner" aria-hidden="true"></div>
+          <div>
+            <p class="title-sm" id="loading-title">Checking with AI Scam Shield...</p>
+            <p class="muted" id="loading-preview"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="error-card" class="card card-danger hidden" aria-live="polite">
+        <p class="badge badge-danger" id="error-badge">Connection error</p>
+        <p class="body-text" id="error-message"></p>
+        <button type="button" id="retry-btn" class="btn-secondary">Retry check</button>
+      </section>
+
+      <section id="empty-card" class="card">
+        <p class="badge badge-blue">Ready</p>
+        <p class="title-sm">Right-click any text or link</p>
+        <p class="body-text">
+          Select suspicious text or a link on any webpage, right-click, and choose
+          <strong>Check with AI Scam Shield</strong> — or paste content below.
+        </p>
+      </section>
+
+      <section id="result-card" class="card hidden" aria-live="polite">
+        <div class="verdict-head">
+          <div class="meter-wrap">
+            <svg viewBox="0 0 84 84" class="meter-svg" aria-hidden="true">
+              <circle cx="42" cy="42" r="35" class="meter-track" />
+              <circle cx="42" cy="42" r="35" class="meter-arc" id="meter-arc" />
+            </svg>
+            <div class="meter-center">
+              <span class="meter-score" id="score-value">0</span>
+              <span class="meter-unit">/100</span>
+            </div>
+          </div>
+
+          <div class="verdict-meta">
+            <div class="pill-row">
+              <span class="badge" id="risk-badge">Safe</span>
+              <span class="badge badge-neutral" id="scam-type-badge">safe</span>
+            </div>
+            <p class="snippet-box" id="inspected-snippet"></p>
+          </div>
+        </div>
+
+        <p class="body-text" id="explanation-text"></p>
+
+        <div id="flags-block" class="sub-block hidden">
+          <p class="label-mono" id="flags-heading">Red flags</p>
+          <ul id="flags-list" class="flag-list"></ul>
+        </div>
+
+        <div id="advice-block" class="sub-block hidden">
+          <p class="label-mono" id="advice-heading">What to do</p>
+          <ul id="advice-list" class="advice-list"></ul>
+        </div>
+
+        <div class="result-actions">
+          <button type="button" id="report-domain-btn" class="btn-secondary hidden">
+            Report domain
+          </button>
+          <a
+            id="open-dashboard-link"
+            href="http://localhost:5173"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-link"
+          >
+            Open web shield
+          </a>
+        </div>
+        <p id="report-status" class="status-note hidden"></p>
+      </section>
+
+      <section class="card">
+        <form id="manual-form" class="manual-form">
+          <label for="manual-input" class="label-mono" id="manual-label">
+            Quick message or URL check
+          </label>
+          <textarea
+            id="manual-input"
+            rows="2"
+            placeholder="Paste a suspicious SMS, WhatsApp text, or URL..."
+          ></textarea>
+          <button type="submit" class="btn-primary" id="manual-submit-btn">
+            Check with AI Scam Shield
+          </button>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <label for="api-url-input" class="label-mono">API</label>
+        <input
+          id="api-url-input"
+          type="url"
+          value="http://localhost:8000"
+          spellcheck="false"
+        />
+        <button type="button" id="save-api-btn" class="btn-mini">Save</button>
+      </footer>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
